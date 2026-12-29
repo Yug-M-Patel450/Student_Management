@@ -6,3 +6,5 @@ add_student("Amit", 78)
 
 print("Student Records:")
 display_students()
+
+print("Grade: A")
